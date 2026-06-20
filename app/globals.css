@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+body {
+  background-color: #111827;
+  color: #ffffff;
+}
+
+/* Utilitas untuk menyembunyikan scrollbar bawaan tapi tetap bisa di-scroll */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Styling tambahan untuk highlight teks lirik warna kuning dari Backend */
+.highlight {
+  color: #fbbf24;
+  font-weight: 700;
+  background-color: rgba(251, 191, 36, 0.1);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+/* --- Custom Scrollbar Glassmorphism --- */
+
+/* Menentukan lebar scrollbar untuk elemen yang memakai kelas ini */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Latar belakang jalur scroll (track) dibuat tembus pandang */
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  margin-top: 20px; /* Memberi jarak dari atas border box */
+  margin-bottom: 20px;
+}
+
+/* Pegangan scroll (thumb) dibuat ala kaca (lebih tebal dari background lirik) */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15); 
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Garis tepi kaca tipis */
+}
+
+/* Saat scrollbar disorot mouse, sedikit lebih terang */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
