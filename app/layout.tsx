@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Gol D Lyric",
-  description: "Mesin pencari lirik lagu gratis",
+  description: "Mesin pencari lirik lagu Indonesia gratis",
 };
 
 export default function RootLayout({
